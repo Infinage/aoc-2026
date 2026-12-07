@@ -1,7 +1,0 @@
-.{
-    .name = .aoc_2026,
-    .version = "0.0.1",
-    .minimum_zig_version = "0.17.1",
-    .paths = .{""},
-    .fingerprint = 0x6c3d72fc136e89f4,
-}
